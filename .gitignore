@@ -1,0 +1,8 @@
+.DS_Store
+*.zip
+*.pages
+*.pdf
+outputs/
+temp/
+.cache/
+node_modules/
